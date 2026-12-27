@@ -118,8 +118,7 @@
         '<div class="copyright container">© ' + Math.max(2026, new Date().getFullYear()) +
           " Kutuss Design Lab (Pvt) Ltd. All Rights Reserved.</div>" +
       "</footer>" +
-      '<button class="fab fab-top" type="button" aria-label="Back to top">' + ICONS.up + "</button>" +
-      '<a class="fab fab-wa" href="' + SITE.wa() + '" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">' + ICONS.wa + "</a>";
+      '<button class="fab fab-top" type="button" aria-label="Back to top">' + ICONS.up + "</button>";
   }
 
   /* Elements written as <i data-icon="name"></i> in the pages get their SVG here. */
