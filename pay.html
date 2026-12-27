@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Client Portal | Kutuss Design Lab</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=JetBrains+Mono:wght@500;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script>document.documentElement.classList.add("js");try{var t=localStorage.getItem("kdl-theme");if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+</head>
+<body data-page="portal">
+<div id="site-header"></div>
+
+<main>
+  <header class="page-head container">
+    <div class="path">kutuss://portal/secure</div>
+    <h1>Client <span class="grad-text">Portal</span></h1>
+    <p>Enter your credentials to securely view and pay your invoice.</p>
+  </header>
+
+  <section class="container">
+    <div class="panel vault">
+      <div id="login-view">
+        <div class="lock"><i data-icon="portal"></i></div>
+        <form id="loginForm">
+          <div class="field"><label for="username">Username</label><input class="input" id="username" name="username" autocomplete="username" autocapitalize="none" required></div>
+          <div class="field"><label for="password">Password</label><input class="input" id="password" name="password" type="password" autocomplete="current-password" required></div>
+          <button type="submit" class="btn btn-primary block">Secure Login</button>
+          <p class="form-msg" id="loginMessage" role="alert"></p>
+        </form>
+        <p style="font-size:.86rem">Trouble signing in? <a href="https://wa.me/94778899312?text=Hi%20Kutuss%2C%20I%20need%20help%20with%20the%20Client%20Portal." target="_blank" rel="noopener"><strong>Message us on WhatsApp</strong></a></p>
+      </div>
+
+      <div id="dashboard-view" hidden>
+        <div class="lock"><i data-icon="services"></i></div>
+        <h2>Welcome, <span class="grad-text" id="customer-name"></span></h2>
+        <p style="margin:14px 0 24px">Your invoice is ready. Pay securely with PayHere.</p>
+        <a class="btn btn-primary block" id="pay-now-btn" target="_blank" rel="noopener">Pay Now</a>
+        <button type="button" class="btn btn-ghost block" id="logout" style="margin-top:12px">Log out</button>
+      </div>
+    </div>
+    <img class="pay-banner" src="https://kutusslab.lk/payhere_square_banner_dark.png" alt="PayHere accepted payment methods" loading="lazy" data-optional width="494" height="252" style="margin:34px auto 0;width:min(320px,100%)">
+  </section>
+</main>
+
+<div id="site-footer"></div>
+<script src="js/layout.js"></script>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+<script src="js/portal-data.js"></script>
+<script src="js/portal-crypto.js"></script>
+<script src="js/portal.js"></script>
+</body>
+</html>
